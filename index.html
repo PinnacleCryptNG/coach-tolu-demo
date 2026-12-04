@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coach Tolu: strength coaching in Lekki and online</title>
+<meta name="description" content="Answer three questions and Coach Tolu draws your first week of training on the spot. Then book a free 20-minute call about it.">
+<meta property="og:title" content="Coach Tolu: see your first week before you pay">
+<meta property="og:description" content="Three taps. Your first week of training, drawn on the spot.">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Coach Tolu home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 9a5 5 0 0 1 10 0" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="19" r="9" fill="currentColor"/></svg>
+    Coach Tolu
+  </a>
+  <nav><a href="#plan">Your week</a><a href="#how">How it works</a><a href="#price">Price</a></nav>
+  <a class="nav-cta" href="#plan">Draw my week</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Strong is a <mark>schedule</mark>, not a mood.</h1>
+      <p>Tell me three things about you. I'll draw your first week of training right here, then we can talk it through on a free call.</p>
+      <a class="btn" href="#plan">Draw my first week</a>
+      <p class="who">Tolu Adeyemi · strength coach since 2015 · Lekki and online</p>
+    </div>
+    <figure class="hero-photo">
+      <img src="/img/tolu.webp" alt="Coach Tolu smiling in the gym, wearing a black training shirt" width="1067" height="1600">
+      <svg class="scribble" viewBox="0 0 220 120" aria-hidden="true"><path d="M10 90 C 60 20, 120 10, 190 40" /><path d="M175 22 L192 40 L168 50" /></svg>
+      <figcaption>That's me. Ten years of getting busy Lagos people strong.</figcaption>
+    </figure>
+  </section>
+
+  <section class="builder" id="plan">
+    <div class="paper">
+      <div class="steps" id="steps">
+        <fieldset class="q" data-q="goal">
+          <legend><span>1</span>What do you want most?</legend>
+          <div class="opts">
+            <button type="button" data-v="strong"><svg viewBox="0 0 24 24"><path d="M8 7a4 4 0 0 1 8 0"/><circle cx="12" cy="14" r="6"/></svg>Get stronger</button>
+            <button type="button" data-v="lean"><svg viewBox="0 0 24 24"><path d="M12 3c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 3 3 3 0-3 0-5 0-7z"/></svg>Lose fat</button>
+            <button type="button" data-v="pain"><svg viewBox="0 0 24 24"><path d="M12 3v18M6 8c2 2 10 2 12 0M7 16c2-2 8-2 10 0"/></svg>Move without pain</button>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="days">
+          <legend><span>2</span>How many days a week can you train?</legend>
+          <div class="opts">
+            <button type="button" data-v="2"><b>2</b>days</button>
+            <button type="button" data-v="3"><b>3</b>days</button>
+            <button type="button" data-v="4"><b>4</b>days</button>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="place">
+          <legend><span>3</span>Where will you train?</legend>
+          <div class="opts">
+            <button type="button" data-v="gym"><svg viewBox="0 0 24 24"><path d="M3 12h18M6 7v10M9 5v14M15 5v14M18 7v10"/></svg>A gym</button>
+            <button type="button" data-v="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/><path d="M9 15h6"/></svg>Home, with dumbbells</button>
+            <button type="button" data-v="none"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M7 10l5 2 5-2M9 21l3-7 3 7"/></svg>No equipment</button>
+          </div>
+        </fieldset>
+      </div>
+      <div class="week-wrap" id="weekWrap" hidden>
+        <div class="week-head">
+          <h2 id="weekTitle">Your first week</h2>
+          <p id="weekNote"></p>
+        </div>
+        <ol class="week" id="week"></ol>
+        <div class="week-foot">
+          <a class="btn" id="book" href="#" target="_blank" rel="noopener">Book a free 20-min call about this week</a>
+          <button class="link" id="again" type="button">Change my answers</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <h2>How coaching works</h2>
+    <ol class="how-list">
+      <li><img src="/img/client1.webp" alt="Coach correcting a client's dumbbell curl in the gym" loading="lazy"><h3>Week one, together</h3><p>We do your first session side by side, in Lekki or on video. I watch how you move before I add weight.</p></li>
+      <li><img src="/img/pushup.webp" alt="Man doing push-ups on two yellow kettlebells" loading="lazy"><h3>A plan that changes with you</h3><p>Every Sunday you get next week's plan on WhatsApp, based on what you actually lifted, not a PDF from January.</p></li>
+      <li><img src="/img/client2.webp" alt="Smiling woman holding two red dumbbells out in front of her" loading="lazy"><h3>Check-ins you can't dodge</h3><p>A two-minute voice note after each session. Miss two in a row and I call you. Clients say this is the part that works.</p></li>
+    </ol>
+  </section>
+
+  <section class="price" id="price">
+    <div class="price-copy">
+      <h2>One price, no packages to decode</h2>
+      <p>Online coaching is the same plan, the same check-ins, from anywhere in the world. Cancel any month with one message.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><h3>Online</h3><p class="amt">$60<span>/month</span></p><ul><li>Weekly plan on WhatsApp</li><li>Form checks on video</li><li>Voice-note check-ins</li></ul></article>
+      <article class="card hot"><h3>In person, Lekki</h3><p class="amt">₦150k<span>/month</span></p><ul><li>Everything in Online</li><li>2 sessions a week with me</li><li>Gym fee included</li></ul></article>
+    </div>
+  </section>
+
+  <section class="quote">
+    <img src="/img/swing.webp" alt="Man lifting a yellow kettlebell between his legs in a gym" loading="lazy">
+    <blockquote><p>“I'd bought three gym memberships before. This is the first time someone told me exactly what to do on Tuesday.”</p><cite>Chidi, 41, banker. Deadlift went from 40kg to 110kg in 7 months.</cite></blockquote>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="brand-foot">Coach Tolu</p>
+  <p>Admiralty Way, Lekki Phase 1, Lagos · Online worldwide</p>
+  <p class="concept">A concept site. Coach Tolu and the client quote are made up for this demo. Designed and built by <a href="https://pinnaclecrypt.vercel.app">PinnacleCrypt</a> with AI.</p>
+  <details><summary>Photo credits</summary><p>All photos from Pexels: coach portrait by Ushindi Namegabe, coaching session by Julia Larson, dumbbells by Gustavo Fring, kettlebell photos by Ketut Subiyanto.</p></details>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
