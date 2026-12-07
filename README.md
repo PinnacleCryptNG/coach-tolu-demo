@@ -4,4 +4,4 @@ Concept site for a strength coach. Visitors answer three questions (goal, days p
 
 Plain HTML, CSS and JS, no build step. Run locally with `python3 -m http.server` and open http://localhost:8000.
 
-Coach Tolu is not a real coach. Photos are from Pexels (credits in the site footer).
+Coach Tolu is not a real coach. Photos are from Pexels.
