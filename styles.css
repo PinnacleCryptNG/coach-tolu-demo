@@ -124,3 +124,4 @@ cite{display:block;margin-top:22px;font-style:normal;color:var(--pen);font-weigh
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}mark{background-size:100% 100%}.scribble path{stroke-dashoffset:0}}
 @media (max-width:400px){.nav{gap:10px;padding-left:14px;padding-right:14px}.brand{font-size:17px;gap:7px}.brand svg{width:22px;height:22px}.nav-cta{padding:8px 12px;font-size:14px}}
+@media (max-width:400px){.price>*,.cards>*{min-width:0}.card{padding:20px}.price-copy h2,.card{overflow-wrap:anywhere}}
